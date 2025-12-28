@@ -86,7 +86,7 @@ public class LinkedList {
 				p = p.getLink();
 			}
 			p.setLink(list2.first);
-			list1.length = list1.length() + list2.length();
+			// list1.length = list1.length() + list2.length();
 			return list1;
 		}
 	}
@@ -124,16 +124,16 @@ public class LinkedList {
 	
 	public void print() {
 		ListNode node = first;
-		/*
+
 		for(int i = 0; i<length; i++) {
 			System.out.println(node.getName());
 			node = node.getLink();
 		}
-		*/
-		while( node != null) {
+
+		/*while( node != null) {
 			System.out.println(node.getName());
 			node = node.getLink();
-		}
+		}*/
 	}
 
 }
